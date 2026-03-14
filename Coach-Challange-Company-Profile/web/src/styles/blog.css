@@ -1,0 +1,271 @@
+/* ===============================
+   BLOG SECTION
+================================ */
+
+.blog-section {
+  padding: 100px 60px;
+  background: #0a0a0a;
+  color: white;
+}
+
+.blog-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* ===============================
+   BLOG HEADER
+================================ */
+
+.blog-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 50px;
+}
+
+.blog-header h1 {
+  color: #f4c542;
+}
+
+/* ===============================
+   CREATE BLOG BUTTON
+================================ */
+
+.create-blog-btn {
+  background: #f4c542;
+  color: black;
+  padding: 10px 18px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.create-blog-btn:hover {
+  background: #ffd75e;
+}
+
+/* ===============================
+   BLOG GRID
+================================ */
+
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+/* ===============================
+   BLOG CARD
+================================ */
+
+.blog-card {
+  background: #111;
+  border-radius: 12px;
+  padding: 24px;
+  transition: all 0.3s ease;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.blog-card:hover {
+  transform: translateY(-6px);
+  border-color: #f4c542;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+/* ===============================
+   SMALL TITLE (TOP OF CARD)
+================================ */
+
+.blog-card h4 {
+  text-align: center;
+  color: #f4c542;
+  font-size: 14px;
+  margin-bottom: 12px;
+  font-weight: 500;
+}
+
+/* ===============================
+   MAIN TITLE
+================================ */
+
+.blog-card h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+/* ===============================
+   DESCRIPTION
+================================ */
+
+.blog-card p {
+  color: #aaa;
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* ===============================
+   READ MORE
+================================ */
+
+.blog-btn {
+  display: block;
+  margin-top: 12px;
+  text-align: center;
+  color: #f4c542;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.blog-btn:hover {
+  text-decoration: underline;
+}
+
+/* ===============================
+   BLOG DETAIL PAGE
+================================ */
+
+.blog-detail {
+  padding: 100px 60px;
+  background: #0a0a0a;
+  color: white;
+}
+
+.blog-detail-container {
+  max-width: 900px;
+  margin: auto;
+}
+
+.blog-detail img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+.blog-detail h1 {
+  color: #f4c542;
+  margin-bottom: 20px;
+}
+
+.blog-detail p {
+  line-height: 1.8;
+  color: #ddd;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 900px) {
+  .blog-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .blog-section {
+    padding: 80px 30px;
+  }
+
+  .blog-header {
+    flex-direction: column;
+    gap: 20px;
+    align-items: flex-start;
+  }
+
+  .blog-grid {
+    grid-template-columns: 1fr;
+  }
+}
+/* =========================
+   CREATE BLOG PAGE
+========================= */
+
+.create-blog-section {
+  padding: 100px 60px;
+  background: #0a0a0a;
+  color: white;
+}
+
+.create-blog-container {
+  max-width: 700px;
+  margin: auto;
+}
+
+.create-blog-container h1 {
+  color: #f4c542;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+/* FORM */
+
+.create-blog-form {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* GROUP */
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  color: #f4c542;
+  font-size: 14px;
+}
+
+/* INPUT */
+
+.form-group input {
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #333;
+  background: #111;
+  color: white;
+  font-size: 14px;
+}
+
+/* TEXTAREA */
+
+.form-group textarea {
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #333;
+  background: #111;
+  color: white;
+  font-size: 14px;
+  resize: vertical;
+}
+
+/* FOCUS */
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #f4c542;
+}
+
+/* BUTTON */
+
+.publish-btn {
+  margin-top: 10px;
+  padding: 12px;
+  background: #f4c542;
+  color: black;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.publish-btn:hover {
+  background: #ffd75e;
+}

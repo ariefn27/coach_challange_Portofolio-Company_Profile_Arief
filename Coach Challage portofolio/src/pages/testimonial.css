@@ -1,0 +1,103 @@
+/* ================= SECTION ================= */
+
+.testimonial {
+  position: relative;
+  padding: 140px 80px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  text-align: center;
+}
+
+.testimonial::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.testimonial > * {
+  position: relative;
+  z-index: 1;
+}
+
+.testimonial-title {
+  font-size: 48px;
+  letter-spacing: 4px;
+  margin-bottom: 80px;
+}
+
+/* ================= GRID ================= */
+
+.testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 60px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* ================= CARD ================= */
+
+.testimonial-card {
+  position: relative;
+  background: rgba(25, 25, 30, 0.95);
+  border-radius: 20px;
+  padding: 80px 30px 40px;
+  transition: 0.4s ease;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+}
+
+.testimonial-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 25px 60px rgba(61, 106, 255, 0.4);
+}
+
+/* ================= IMAGE ================= */
+
+.testimonial-img {
+  position: absolute;
+  top: -60px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.testimonial-img img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 6px solid #0a0f1f;
+}
+
+/* ================= CONTENT ================= */
+
+.testimonial-content h3 {
+  margin-bottom: 15px;
+  font-size: 18px;
+  letter-spacing: 1px;
+}
+
+.stars {
+  font-size: 20px;
+  margin-bottom: 20px;
+  color: #00ff99;
+}
+
+.testimonial-content p {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #ddd;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+  .testimonial {
+    padding: 100px 40px;
+  }
+
+  .testimonial-title {
+    font-size: 36px;
+  }
+}

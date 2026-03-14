@@ -1,0 +1,24 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: #050a19;
+  color: #ffffff;
+  overflow-x: hidden;
+}
+
+section {
+  position: relative;
+  width: 100%;
+  display: block;
+}
